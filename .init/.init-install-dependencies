@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/home/kavia/workspace/code-generation/web3d-video-editor-209414-209433/video_editing_frontend"
+}
